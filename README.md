@@ -36,7 +36,7 @@ A multi-tenant Retrieval-Augmented Generation (RAG) backend built with FastAPI, 
                                 ┌───────────────────────────────────────────────┐
                                 │                Query Rewriter                 │
                                 │      (Context-aware standalone query via      │
-                                │              Gemini 3.5 Flash)                │
+                                │              Gemini LLM model)                │
                                 └───────────────────────┬───────────────────────┘
                                                         │
                                                         ▼
@@ -59,7 +59,7 @@ A multi-tenant Retrieval-Augmented Generation (RAG) backend built with FastAPI, 
                                                         │
                                                         ▼
                                 ┌───────────────────────────────────────────────┐
-                                │              Gemini 3.5 Flash                 │
+                                │              Gemini LLM model                 │
                                 │         (Grounded Synthesis & Citations)      │
                                 │         [Fails safe with is_degraded]         │
                                 └───────────────────────┬───────────────────────┘
@@ -88,7 +88,7 @@ A multi-tenant Retrieval-Augmented Generation (RAG) backend built with FastAPI, 
 - **Embeddings**: `BAAI/bge-m3` (1024-dim dense) running locally via `sentence-transformers`
 - **CPU-Only PyTorch**: Configured via `uv` wheel index to avoid multi-gigabyte CUDA packages
 - **Document Extractors**: `pypdf` (PDF), `python-docx` (DOCX), pure UTF-8 (TXT)
-- **LLM**: Google Gemini (`gemini-3.5-flash`) via `google-genai` SDK
+- **LLM**: Google Gemini via `google-genai` SDK; the model is set with `GEMINI_MODEL` (default `gemini-3.5-flash-lite`)
 - **Safe Calculator**: `asteval` safe arithmetic evaluation (no arbitrary code execution)
 - **Authentication**: JWT tokens (`pyjwt`) with `bcrypt` password hashing
 
@@ -128,6 +128,8 @@ Key environment settings in `.env.example`:
 | `MONGODB_DB_NAME` | MongoDB database name | `multitenant_rag` |
 | `QDRANT_URL` | Qdrant service URL | `http://localhost:6333` |
 | `GEMINI_API_KEY` | Google Gemini API key | Optional for tests; required for live synthesis |
+| `GEMINI_MODEL` | Gemini model used for query rewriting, tool calls and answers | `gemini-3.5-flash-lite` |
+| `GEMINI_TIMEOUT_SECONDS` | Timeout in seconds for each Gemini call | `30` |
 | `JWT_SECRET` | Secret key for signing tokens | Set a 32+ character random secret |
 | `JWT_ALGORITHM` | Algorithm for JWT tokens | `HS256` |
 | `ACCESS_TOKEN_EXPIRE_MINUTES` | Token lifetime | `1440` (24 hours) |
@@ -335,7 +337,7 @@ uv pip check
 ## ⚠️ Tested vs. Unverified Status
 
 - **Ingestion, Chunking, Retrieval & Isolation**: Fully tested and verified through automated test suites (parsing, BGE-M3 local vector generation, Qdrant multi-tenant filtering, parent document validation, source mapping, and RBAC).
-- **Live Gemini Answer Generation**: In live local end-to-end smoke testing, calls to the external Google Gemini API encountered free-tier HTTP 429 quota limits. Consequently, **live Gemini answer synthesis remains unverified against live external LLM endpoints**. In test suites, Gemini interactions are hermetically mocked.
+- **Live Gemini Answer Generation**: Checked in a small local smoke test on 16 November 2026 with `gemini-3.5-flash-lite`: one short raw-text document, one answerable question (correct answer returned with its source) and three unanswerable questions (each returned "I couldn't find this information in your documents." with empty sources). This is a smoke test, not an accuracy evaluation; other Gemini models and larger document sets are untested. In test suites, Gemini interactions are hermetically mocked.
 - **No Grounding Guarantees**: This software does not guarantee factual correctness or hallucination-free generation from external LLM providers. Do not deploy to production without external quota provisioning and application-level evaluation.
 
 ---

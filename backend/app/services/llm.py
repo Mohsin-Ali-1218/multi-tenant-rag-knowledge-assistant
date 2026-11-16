@@ -40,14 +40,14 @@ Rules:
 
     try:
         client = get_genai_client()
-        # Non-blocking async execution with 3 second timeout
+        # Non-blocking async execution with a configurable timeout
         response = await asyncio.wait_for(
             asyncio.to_thread(
                 client.models.generate_content,
-                model="gemini-3.5-flash",
+                model=settings.GEMINI_MODEL,
                 contents=prompt
             ),
-            timeout=3.0
+            timeout=settings.GEMINI_TIMEOUT_SECONDS
         )
         rewritten = response.text.strip() if response.text else latest_message
         logger.info(f"Query rewrite | Original: '{latest_message}' | Rewritten: '{rewritten}'")
@@ -148,15 +148,15 @@ async def run_rag_agent(
         client = get_genai_client()
         config = types.GenerateContentConfig(tools=[agent_tools])
         
-        # Step 1: Initial agent call with non-blocking 3.0s timeout
+        # Step 1: Initial agent call with a non-blocking configurable timeout
         initial_response = await asyncio.wait_for(
             asyncio.to_thread(
                 client.models.generate_content,
-                model="gemini-3.5-flash",
+                model=settings.GEMINI_MODEL,
                 contents=f"User Query: {rewritten_query}",
                 config=config
             ),
-            timeout=3.0
+            timeout=settings.GEMINI_TIMEOUT_SECONDS
         )
 
         function_calls = initial_response.function_calls or []
@@ -213,10 +213,10 @@ Please provide a clear, helpful response strictly adhering to the rules above.
             final_resp = await asyncio.wait_for(
                 asyncio.to_thread(
                     client.models.generate_content,
-                    model="gemini-3.5-flash",
+                    model=settings.GEMINI_MODEL,
                     contents=synthesis_prompt
                 ),
-                timeout=3.0
+                timeout=settings.GEMINI_TIMEOUT_SECONDS
             )
             answer = final_resp.text.strip() if final_resp.text else GROUNDED_REJECTION_MESSAGE
 

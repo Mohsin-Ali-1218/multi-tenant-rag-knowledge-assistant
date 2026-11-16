@@ -41,6 +41,14 @@ class Settings:
         return key
 
     @property
+    def GEMINI_MODEL(self) -> str:
+        return os.getenv("GEMINI_MODEL", "").strip() or "gemini-3.5-flash-lite"
+
+    @property
+    def GEMINI_TIMEOUT_SECONDS(self) -> float:
+        return float(os.getenv("GEMINI_TIMEOUT_SECONDS", "30"))
+
+    @property
     def JWT_SECRET(self) -> str:
         secret = os.getenv("JWT_SECRET", "").strip()
         if not secret:
