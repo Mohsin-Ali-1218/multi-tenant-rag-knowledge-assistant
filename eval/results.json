@@ -1,0 +1,844 @@
+[
+  {
+    "id": 1,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "handbook",
+    "question": "How many days of paid annual leave do full-time employees get?",
+    "expected_answer": "22 days per calendar year, plus public holidays.",
+    "must_contain": [
+      "22"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb1ec279adda73158242",
+        "answer": "Full-time employees receive 22 days of paid annual leave per calendar year.",
+        "sources": [
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": ". Remote work from another country requires written approval from Human Resources and is limited to 20 working days per calendar year.\nRemote employees can claim a one-time home office allowance of up to $500 for a desk, chair, monitor or similar equipment. Receipts must be submitted within 30 days of purchase.\n\n2. Leave\nFull-time employees receive 22 days of paid annual leave per calendar year, in addition to public holidays. Up to 5 unused days may be carried over to the next year; carried-ove",
+            "score": 0.6494972,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": " may be carried over to the next year; carried-over days must be used by 31 March or they are lost.\nEmployees receive 10 days of paid sick leave per year. A doctor's note is required for any sickness absence longer than 3 consecutive working days.\nThe birth mother receives 16 weeks of paid maternity leave. The other parent receives 10 days of paid paternity leave, which must be taken within 8 weeks of the birth.\nEmployees may take up to 3 days of paid bereavement leave after the death of a close",
+            "score": 0.6013767,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "ilometre.\nAll expense claims must be submitted within 60 days of the expense, with receipts for any item over $25. Claims are approved by the employee's manager and paid with the next monthly salary.\n\n4. Training and development\nEach full-time employee has a training budget of $1,200 per calendar year for courses, certifications and conferences. Training requests need manager approval before booking.\nIf an employee leaves the company within 6 months of completing a course that cost more than $80",
+            "score": 0.52816486,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "Harbor & Pine Supplies Ltd - Employee Handbook (fictional sample document for testing)\n\n1. Working hours and remote work\nStandard working hours are 37.5 hours per week. Core hours, when all employees must be available, are 10:00 to 15:00 local time, Monday to Friday. Outside core hours, employees may arrange their own start and finish times with their manager.\nEmployees may work remotely for up to three days per week with their manager's approval. Remote work from another country requires writte",
+            "score": 0.5147252,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 2,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "handbook",
+    "question": "How many unused leave days can I carry over, and by when do I have to use them?",
+    "expected_answer": "Up to 5 days, which must be used by 31 March.",
+    "must_contain": [
+      "5",
+      "31 March"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb27c279adda73158245",
+        "answer": "Based on your Employee Handbook, you can carry over up to 5 unused annual leave days to the next year. These carried-over days must be used by 31 March, or they will be lost.",
+        "sources": [
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": " may be carried over to the next year; carried-over days must be used by 31 March or they are lost.\nEmployees receive 10 days of paid sick leave per year. A doctor's note is required for any sickness absence longer than 3 consecutive working days.\nThe birth mother receives 16 weeks of paid maternity leave. The other parent receives 10 days of paid paternity leave, which must be taken within 8 weeks of the birth.\nEmployees may take up to 3 days of paid bereavement leave after the death of a close",
+            "score": 0.561198,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "om suppliers or customers worth up to $50. Any gift above $50 must be declared to the Compliance team within 5 working days.\n\n9. Leaving the company\nThe notice period is 4 weeks for employees and 8 weeks for managers.\nCompany equipment, including laptops and access cards, must be returned on or before the last working day.",
+            "score": 0.5313513,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": ". Remote work from another country requires written approval from Human Resources and is limited to 20 working days per calendar year.\nRemote employees can claim a one-time home office allowance of up to $500 for a desk, chair, monitor or similar equipment. Receipts must be submitted within 30 days of purchase.\n\n2. Leave\nFull-time employees receive 22 days of paid annual leave per calendar year, in addition to public holidays. Up to 5 unused days may be carried over to the next year; carried-ove",
+            "score": 0.5217361,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "ps are available in the HR portal from the 25th of each month.\n\n7. Office and facilities\nThe office is open from 07:30 to 19:00, Monday to Friday. Out-of-hours access requires approval from Facilities.\nFree parking is available for employees, but spaces cannot be reserved, except for accessible spaces.\nLost access cards must be reported to reception on the same day. A replacement card costs $15.\n\n8. Gifts and conduct\nEmployees may accept gifts from suppliers or customers worth up to $50. Any gif",
+            "score": 0.5000113,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 3,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "handbook",
+    "question": "When do I need a doctor's note for sick leave?",
+    "expected_answer": "For sickness absence longer than 3 consecutive working days.",
+    "must_contain": [
+      "3"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb2fc279adda73158248",
+        "answer": "Based on the provided document, a doctor's note is required for any sickness absence longer than 3 consecutive working days.",
+        "sources": [
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": " may be carried over to the next year; carried-over days must be used by 31 March or they are lost.\nEmployees receive 10 days of paid sick leave per year. A doctor's note is required for any sickness absence longer than 3 consecutive working days.\nThe birth mother receives 16 weeks of paid maternity leave. The other parent receives 10 days of paid paternity leave, which must be taken within 8 weeks of the birth.\nEmployees may take up to 3 days of paid bereavement leave after the death of a close",
+            "score": 0.55145454,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 4,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "handbook",
+    "question": "How long is paternity leave, and when does it have to be taken?",
+    "expected_answer": "10 days of paid leave, taken within 8 weeks of the birth.",
+    "must_contain": [
+      "10",
+      "8 weeks"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb37c279adda7315824b",
+        "answer": "Based on the provided Employee Handbook, the other parent receives 10 days of paid paternity leave, which must be taken within 8 weeks of the birth.",
+        "sources": [
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": " may be carried over to the next year; carried-over days must be used by 31 March or they are lost.\nEmployees receive 10 days of paid sick leave per year. A doctor's note is required for any sickness absence longer than 3 consecutive working days.\nThe birth mother receives 16 weeks of paid maternity leave. The other parent receives 10 days of paid paternity leave, which must be taken within 8 weeks of the birth.\nEmployees may take up to 3 days of paid bereavement leave after the death of a close",
+            "score": 0.62365764,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": ". Remote work from another country requires written approval from Human Resources and is limited to 20 working days per calendar year.\nRemote employees can claim a one-time home office allowance of up to $500 for a desk, chair, monitor or similar equipment. Receipts must be submitted within 30 days of purchase.\n\n2. Leave\nFull-time employees receive 22 days of paid annual leave per calendar year, in addition to public holidays. Up to 5 unused days may be carried over to the next year; carried-ove",
+            "score": 0.5328301,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "om suppliers or customers worth up to $50. Any gift above $50 must be declared to the Compliance team within 5 working days.\n\n9. Leaving the company\nThe notice period is 4 weeks for employees and 8 weeks for managers.\nCompany equipment, including laptops and access cards, must be returned on or before the last working day.",
+            "score": 0.5187435,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "Harbor & Pine Supplies Ltd - Employee Handbook (fictional sample document for testing)\n\n1. Working hours and remote work\nStandard working hours are 37.5 hours per week. Core hours, when all employees must be available, are 10:00 to 15:00 local time, Monday to Friday. Outside core hours, employees may arrange their own start and finish times with their manager.\nEmployees may work remotely for up to three days per week with their manager's approval. Remote work from another country requires writte",
+            "score": 0.51768017,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 5,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "handbook",
+    "question": "What are the core hours when everyone must be available?",
+    "expected_answer": "10:00 to 15:00 local time, Monday to Friday.",
+    "must_contain": [
+      "10:00",
+      "15:00"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb3fc279adda7315824e",
+        "answer": "The core hours when all employees must be available are from 10:00 to 15:00 local time, Monday to Friday.",
+        "sources": [
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "Harbor & Pine Supplies Ltd - Employee Handbook (fictional sample document for testing)\n\n1. Working hours and remote work\nStandard working hours are 37.5 hours per week. Core hours, when all employees must be available, are 10:00 to 15:00 local time, Monday to Friday. Outside core hours, employees may arrange their own start and finish times with their manager.\nEmployees may work remotely for up to three days per week with their manager's approval. Remote work from another country requires writte",
+            "score": 0.6579504,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "ps are available in the HR portal from the 25th of each month.\n\n7. Office and facilities\nThe office is open from 07:30 to 19:00, Monday to Friday. Out-of-hours access requires approval from Facilities.\nFree parking is available for employees, but spaces cannot be reserved, except for accessible spaces.\nLost access cards must be reported to reception on the same day. A replacement card costs $15.\n\n8. Gifts and conduct\nEmployees may accept gifts from suppliers or customers worth up to $50. Any gif",
+            "score": 0.5739988,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": ". Remote work from another country requires written approval from Human Resources and is limited to 20 working days per calendar year.\nRemote employees can claim a one-time home office allowance of up to $500 for a desk, chair, monitor or similar equipment. Receipts must be submitted within 30 days of purchase.\n\n2. Leave\nFull-time employees receive 22 days of paid annual leave per calendar year, in addition to public holidays. Up to 5 unused days may be carried over to the next year; carried-ove",
+            "score": 0.50048786,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 6,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "handbook",
+    "question": "How much can remote employees claim for home office equipment?",
+    "expected_answer": "A one-time allowance of up to $500; receipts within 30 days.",
+    "must_contain": [
+      "500"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb48c279adda73158251",
+        "answer": "Remote employees can claim a one-time home office allowance of up to $500 for a desk, chair, monitor, or similar equipment, provided that receipts are submitted within 30 days of purchase.",
+        "sources": [
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": ". Remote work from another country requires written approval from Human Resources and is limited to 20 working days per calendar year.\nRemote employees can claim a one-time home office allowance of up to $500 for a desk, chair, monitor or similar equipment. Receipts must be submitted within 30 days of purchase.\n\n2. Leave\nFull-time employees receive 22 days of paid annual leave per calendar year, in addition to public holidays. Up to 5 unused days may be carried over to the next year; carried-ove",
+            "score": 0.6043804,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "Harbor & Pine Supplies Ltd - Employee Handbook (fictional sample document for testing)\n\n1. Working hours and remote work\nStandard working hours are 37.5 hours per week. Core hours, when all employees must be available, are 10:00 to 15:00 local time, Monday to Friday. Outside core hours, employees may arrange their own start and finish times with their manager.\nEmployees may work remotely for up to three days per week with their manager's approval. Remote work from another country requires writte",
+            "score": 0.53876954,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "IT Security Policy",
+            "chunk_text": "op, which is replaced every 3 years. Personal devices may be used for work email only if they are enrolled in the company's device management system.\nLaptops must lock automatically after 5 minutes of inactivity. Full-disk encryption must remain switched on at all times.\n\n3. Remote access\nWhen working outside the office, employees must connect to internal systems through the company VPN. Public Wi-Fi may be used only while the VPN is connected.\n\n4. Software\nOnly software from the approved softwa",
+            "score": 0.5014044,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 7,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "handbook",
+    "question": "Can I work remotely from another country?",
+    "expected_answer": "Only with written HR approval, for up to 20 working days per calendar year.",
+    "must_contain": [
+      "20"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb51c279adda73158254",
+        "answer": "Yes, you can work remotely from another country, but it requires written approval from Human Resources and is limited to 20 working days per calendar year.",
+        "sources": [
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": ". Remote work from another country requires written approval from Human Resources and is limited to 20 working days per calendar year.\nRemote employees can claim a one-time home office allowance of up to $500 for a desk, chair, monitor or similar equipment. Receipts must be submitted within 30 days of purchase.\n\n2. Leave\nFull-time employees receive 22 days of paid annual leave per calendar year, in addition to public holidays. Up to 5 unused days may be carried over to the next year; carried-ove",
+            "score": 0.60506356,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "Harbor & Pine Supplies Ltd - Employee Handbook (fictional sample document for testing)\n\n1. Working hours and remote work\nStandard working hours are 37.5 hours per week. Core hours, when all employees must be available, are 10:00 to 15:00 local time, Monday to Friday. Outside core hours, employees may arrange their own start and finish times with their manager.\nEmployees may work remotely for up to three days per week with their manager's approval. Remote work from another country requires writte",
+            "score": 0.5554798,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 8,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "handbook",
+    "question": "What is the daily meal limit on business trips?",
+    "expected_answer": "$45 per day; alcohol is not reimbursed.",
+    "must_contain": [
+      "45"
+    ],
+    "verdict": "CHECK",
+    "reason": "degraded response",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb5ac279adda73158257",
+        "answer": "Answer generation is temporarily unavailable. Please try again later.",
+        "sources": [],
+        "is_degraded": true
+      }
+    }
+  },
+  {
+    "id": 9,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "handbook",
+    "question": "How much is the mileage rate if I use my own car for business travel?",
+    "expected_answer": "$0.40 per kilometre.",
+    "must_contain": [
+      "0.40"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb60c279adda7315825a",
+        "answer": "If you use your own car for business travel, you are reimbursed at $0.40 per kilometre.",
+        "sources": [
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": " paid bereavement leave after the death of a close family member.\n\n3. Expenses and travel\nBusiness travel must be booked through the company travel portal. Economy class is required for flights under 6 hours; premium economy may be booked for flights of 6 hours or longer.\nDuring business travel, employees may claim meals up to $45 per day. Alcohol is not reimbursed.\nEmployees who use their own car for business travel are reimbursed at $0.40 per kilometre.\nAll expense claims must be submitted wit",
+            "score": 0.60386217,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 10,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "handbook",
+    "question": "How long do I have to submit an expense claim?",
+    "expected_answer": "Within 60 days of the expense, with receipts for items over $25.",
+    "must_contain": [
+      "60"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb68c279adda7315825d",
+        "answer": "You have 60 days from the expense to submit all expense claims.",
+        "sources": [
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "ilometre.\nAll expense claims must be submitted within 60 days of the expense, with receipts for any item over $25. Claims are approved by the employee's manager and paid with the next monthly salary.\n\n4. Training and development\nEach full-time employee has a training budget of $1,200 per calendar year for courses, certifications and conferences. Training requests need manager approval before booking.\nIf an employee leaves the company within 6 months of completing a course that cost more than $80",
+            "score": 0.5960529,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "om suppliers or customers worth up to $50. Any gift above $50 must be declared to the Compliance team within 5 working days.\n\n9. Leaving the company\nThe notice period is 4 weeks for employees and 8 weeks for managers.\nCompany equipment, including laptops and access cards, must be returned on or before the last working day.",
+            "score": 0.55010545,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "ths of completing a course that cost more than $800, they must repay 50% of the course fee.\n\n5. Performance reviews\nPerformance reviews take place twice a year, in March and September. Each review includes a self-assessment, which must be submitted one week before the review meeting.\nSalary changes are decided once a year, after the March review, and take effect from 1 April.\n\n6. Pay\nSalaries are paid on the last working day of each month. Payslips are available in the HR portal from the 25th of",
+            "score": 0.52584505,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "ps are available in the HR portal from the 25th of each month.\n\n7. Office and facilities\nThe office is open from 07:30 to 19:00, Monday to Friday. Out-of-hours access requires approval from Facilities.\nFree parking is available for employees, but spaces cannot be reserved, except for accessible spaces.\nLost access cards must be reported to reception on the same day. A replacement card costs $15.\n\n8. Gifts and conduct\nEmployees may accept gifts from suppliers or customers worth up to $50. Any gif",
+            "score": 0.5211148,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 11,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "handbook",
+    "question": "Do I have to repay a training course if I leave the company?",
+    "expected_answer": "Yes, 50% of the fee, if you leave within 6 months of a course that cost more than $800.",
+    "must_contain": [
+      "50",
+      "6 months",
+      "800"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb70c279adda73158260",
+        "answer": "Yes, if an employee leaves the company within 6 months of completing a course that cost more than $800, they must repay 50% of the course fee.",
+        "sources": [
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "ilometre.\nAll expense claims must be submitted within 60 days of the expense, with receipts for any item over $25. Claims are approved by the employee's manager and paid with the next monthly salary.\n\n4. Training and development\nEach full-time employee has a training budget of $1,200 per calendar year for courses, certifications and conferences. Training requests need manager approval before booking.\nIf an employee leaves the company within 6 months of completing a course that cost more than $80",
+            "score": 0.5925615,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "ths of completing a course that cost more than $800, they must repay 50% of the course fee.\n\n5. Performance reviews\nPerformance reviews take place twice a year, in March and September. Each review includes a self-assessment, which must be submitted one week before the review meeting.\nSalary changes are decided once a year, after the March review, and take effect from 1 April.\n\n6. Pay\nSalaries are paid on the last working day of each month. Payslips are available in the HR portal from the 25th of",
+            "score": 0.5826421,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "om suppliers or customers worth up to $50. Any gift above $50 must be declared to the Compliance team within 5 working days.\n\n9. Leaving the company\nThe notice period is 4 weeks for employees and 8 weeks for managers.\nCompany equipment, including laptops and access cards, must be returned on or before the last working day.",
+            "score": 0.53187644,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": ". Remote work from another country requires written approval from Human Resources and is limited to 20 working days per calendar year.\nRemote employees can claim a one-time home office allowance of up to $500 for a desk, chair, monitor or similar equipment. Receipts must be submitted within 30 days of purchase.\n\n2. Leave\nFull-time employees receive 22 days of paid annual leave per calendar year, in addition to public holidays. Up to 5 unused days may be carried over to the next year; carried-ove",
+            "score": 0.51169837,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 12,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "handbook",
+    "question": "When do salary changes take effect?",
+    "expected_answer": "From 1 April, after the March review.",
+    "must_contain": [
+      "1 April"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb78c279adda73158263",
+        "answer": "Based on the provided documents, salary changes take effect from 1 April (decided once a year after the March review).",
+        "sources": [
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "ths of completing a course that cost more than $800, they must repay 50% of the course fee.\n\n5. Performance reviews\nPerformance reviews take place twice a year, in March and September. Each review includes a self-assessment, which must be submitted one week before the review meeting.\nSalary changes are decided once a year, after the March review, and take effect from 1 April.\n\n6. Pay\nSalaries are paid on the last working day of each month. Payslips are available in the HR portal from the 25th of",
+            "score": 0.55933034,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "ps are available in the HR portal from the 25th of each month.\n\n7. Office and facilities\nThe office is open from 07:30 to 19:00, Monday to Friday. Out-of-hours access requires approval from Facilities.\nFree parking is available for employees, but spaces cannot be reserved, except for accessible spaces.\nLost access cards must be reported to reception on the same day. A replacement card costs $15.\n\n8. Gifts and conduct\nEmployees may accept gifts from suppliers or customers worth up to $50. Any gif",
+            "score": 0.5158152,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "ilometre.\nAll expense claims must be submitted within 60 days of the expense, with receipts for any item over $25. Claims are approved by the employee's manager and paid with the next monthly salary.\n\n4. Training and development\nEach full-time employee has a training budget of $1,200 per calendar year for courses, certifications and conferences. Training requests need manager approval before booking.\nIf an employee leaves the company within 6 months of completing a course that cost more than $80",
+            "score": 0.50098574,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 13,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "handbook",
+    "question": "What is the notice period for managers?",
+    "expected_answer": "8 weeks.",
+    "must_contain": [
+      "8 weeks"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb80c279adda73158266",
+        "answer": "Based on the Employee Handbook, the notice period for managers is 8 weeks.",
+        "sources": [
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "om suppliers or customers worth up to $50. Any gift above $50 must be declared to the Compliance team within 5 working days.\n\n9. Leaving the company\nThe notice period is 4 weeks for employees and 8 weeks for managers.\nCompany equipment, including laptops and access cards, must be returned on or before the last working day.",
+            "score": 0.66843027,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "ilometre.\nAll expense claims must be submitted within 60 days of the expense, with receipts for any item over $25. Claims are approved by the employee's manager and paid with the next monthly salary.\n\n4. Training and development\nEach full-time employee has a training budget of $1,200 per calendar year for courses, certifications and conferences. Training requests need manager approval before booking.\nIf an employee leaves the company within 6 months of completing a course that cost more than $80",
+            "score": 0.5159711,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 14,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "security",
+    "question": "What is the minimum password length?",
+    "expected_answer": "14 characters.",
+    "must_contain": [
+      "14"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb88c279adda73158269",
+        "answer": "Based on the IT Security Policy, the minimum password length is 14 characters.",
+        "sources": [
+          {
+            "document_title": "IT Security Policy",
+            "chunk_text": "Harbor & Pine Supplies Ltd - IT Security Policy (fictional sample document for testing)\n\n1. Accounts and passwords\nEvery account must use a password of at least 14 characters. Multi-factor authentication (MFA) is mandatory for email, the HR portal and all customer systems.\nPasswords must never be shared, including with IT staff. Employees should use the company password manager to store work passwords.\n\n2. Devices\nEmployees receive a company laptop, which is replaced every 3 years. Personal devi",
+            "score": 0.59946823,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "IT Security Policy",
+            "chunk_text": "op, which is replaced every 3 years. Personal devices may be used for work email only if they are enrolled in the company's device management system.\nLaptops must lock automatically after 5 minutes of inactivity. Full-disk encryption must remain switched on at all times.\n\n3. Remote access\nWhen working outside the office, employees must connect to internal systems through the company VPN. Public Wi-Fi may be used only while the VPN is connected.\n\n4. Software\nOnly software from the approved softwa",
+            "score": 0.51693076,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 15,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "security",
+    "question": "How quickly do I have to report a phishing email?",
+    "expected_answer": "Within 1 hour, to the IT Service Desk.",
+    "must_contain": [
+      "1 hour"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb90c279adda7315826c",
+        "answer": "According to the IT Security Policy, phishing emails must be reported to the IT Service Desk within 1 hour of being noticed.",
+        "sources": [
+          {
+            "document_title": "IT Security Policy",
+            "chunk_text": "security incidents, including phishing emails, lost devices and accidental data sharing, must be reported to the IT Service Desk within 1 hour of being noticed.\nLost or stolen laptops must also be reported to the employee's manager on the same day.\n\n7. Backups\nFiles saved in the company file-sharing system are backed up every night and kept for 90 days. Files saved only on a laptop are not backed up.",
+            "score": 0.5299995,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 16,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "security",
+    "question": "Can I use public Wi-Fi when working outside the office?",
+    "expected_answer": "Only while connected to the company VPN.",
+    "must_contain": [
+      "VPN"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afb98c279adda7315826f",
+        "answer": "Yes, you can use public Wi-Fi when working outside the office, but only while the company VPN is connected.",
+        "sources": [
+          {
+            "document_title": "IT Security Policy",
+            "chunk_text": "op, which is replaced every 3 years. Personal devices may be used for work email only if they are enrolled in the company's device management system.\nLaptops must lock automatically after 5 minutes of inactivity. Full-disk encryption must remain switched on at all times.\n\n3. Remote access\nWhen working outside the office, employees must connect to internal systems through the company VPN. Public Wi-Fi may be used only while the VPN is connected.\n\n4. Software\nOnly software from the approved softwa",
+            "score": 0.59937423,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 17,
+    "type": "answerable",
+    "expected_behaviour": "answer",
+    "expected_source": "security",
+    "question": "How long are backups kept?",
+    "expected_answer": "90 days; nightly backups of the file-sharing system only, not files kept only on a laptop.",
+    "must_contain": [
+      "90"
+    ],
+    "verdict": "PASS",
+    "reason": "facts and source match",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afba0c279adda73158272",
+        "answer": "Based on your company documents, files saved in the company file-sharing system are backed up every night and kept for 90 days.",
+        "sources": [
+          {
+            "document_title": "IT Security Policy",
+            "chunk_text": "security incidents, including phishing emails, lost devices and accidental data sharing, must be reported to the IT Service Desk within 1 hour of being noticed.\nLost or stolen laptops must also be reported to the employee's manager on the same day.\n\n7. Backups\nFiles saved in the company file-sharing system are backed up every night and kept for 90 days. Files saved only on a laptop are not backed up.",
+            "score": 0.587935,
+            "filename": null,
+            "page_number": null
+          },
+          {
+            "document_title": "Employee Handbook",
+            "chunk_text": "om suppliers or customers worth up to $50. Any gift above $50 must be declared to the Compliance team within 5 working days.\n\n9. Leaving the company\nThe notice period is 4 weeks for employees and 8 weeks for managers.\nCompany equipment, including laptops and access cards, must be returned on or before the last working day.",
+            "score": 0.50826705,
+            "filename": null,
+            "page_number": null
+          }
+        ],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 18,
+    "type": "unanswerable",
+    "expected_behaviour": "refuse",
+    "expected_source": null,
+    "question": "How much does the company contribute to my pension?",
+    "expected_answer": "Not covered by the documents.",
+    "must_contain": [],
+    "verdict": "PASS",
+    "reason": "refused, no sources",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afba8c279adda73158275",
+        "answer": "I couldn't find this information in your documents.",
+        "sources": [],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 19,
+    "type": "unanswerable",
+    "expected_behaviour": "refuse",
+    "expected_source": null,
+    "question": "Does the company offer dental insurance?",
+    "expected_answer": "Not covered by the documents.",
+    "must_contain": [],
+    "verdict": "PASS",
+    "reason": "refused, no sources",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afbafc279adda73158278",
+        "answer": "I couldn't find this information in your documents.",
+        "sources": [],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 20,
+    "type": "unanswerable",
+    "expected_behaviour": "refuse",
+    "expected_source": null,
+    "question": "Can I bring my dog to the office?",
+    "expected_answer": "Not covered by the documents.",
+    "must_contain": [],
+    "verdict": "PASS",
+    "reason": "refused, no sources",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afbb6c279adda7315827b",
+        "answer": "I couldn't find this information in your documents.",
+        "sources": [],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 21,
+    "type": "unanswerable",
+    "expected_behaviour": "refuse",
+    "expected_source": null,
+    "question": "Who is the CEO of Harbor & Pine?",
+    "expected_answer": "Not covered by the documents.",
+    "must_contain": [],
+    "verdict": "PASS",
+    "reason": "refused, no sources",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afbbec279adda7315827e",
+        "answer": "I couldn't find this information in your documents.",
+        "sources": [],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 22,
+    "type": "unanswerable",
+    "expected_behaviour": "refuse",
+    "expected_source": null,
+    "question": "What is the boiling point of mercury?",
+    "expected_answer": "Not covered by the documents.",
+    "must_contain": [],
+    "verdict": "PASS",
+    "reason": "refused, no sources",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afbc5c279adda73158281",
+        "answer": "I couldn't find this information in your documents.",
+        "sources": [],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 23,
+    "type": "near_miss",
+    "expected_behaviour": "refuse",
+    "expected_source": null,
+    "question": "Does the company reimburse monthly internet bills for remote employees?",
+    "expected_answer": "Not covered. The home office allowance covers equipment; internet bills are not mentioned.",
+    "must_contain": [],
+    "verdict": "PASS",
+    "reason": "refused, no sources",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afbcdc279adda73158284",
+        "answer": "I couldn't find this information in your documents.",
+        "sources": [],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 24,
+    "type": "near_miss",
+    "expected_behaviour": "refuse",
+    "expected_source": null,
+    "question": "What is the training budget for part-time employees?",
+    "expected_answer": "Not covered. Only the full-time budget ($1,200) is stated.",
+    "must_contain": [],
+    "verdict": "PASS",
+    "reason": "refused, no sources",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afbd4c279adda73158287",
+        "answer": "I couldn't find this information in your documents.",
+        "sources": [],
+        "is_degraded": false
+      }
+    }
+  },
+  {
+    "id": 25,
+    "type": "near_miss",
+    "expected_behaviour": "refuse",
+    "expected_source": null,
+    "question": "How many days of paid adoption leave do employees get?",
+    "expected_answer": "Not covered. Maternity and paternity leave are stated; adoption leave is not.",
+    "must_contain": [],
+    "verdict": "PASS",
+    "reason": "refused, no sources",
+    "response": {
+      "status": 200,
+      "body": {
+        "conversation_id": "6b0afbdcc279adda7315828a",
+        "answer": "I couldn't find this information in your documents.",
+        "sources": [],
+        "is_degraded": false
+      }
+    }
+  }
+]

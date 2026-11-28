@@ -334,10 +334,41 @@ uv pip check
 
 ---
 
+## 📊 Evaluation
+
+A small, repeatable test set lives in [`eval/`](eval/): two fictional documents (`employee-handbook.txt`, `it-security-policy.txt`), 25 questions with expected answers (`questions.json`), a runner script (`run_eval.py`, standard library only) and the raw responses from the latest run (`results.json`). The script sends every question to the running API as a new conversation.
+
+**Run on 28 November 2026** with `gemini-3.5-flash-lite` (the default), on a local machine:
+
+| Question type | Questions | Correct | What counts as correct |
+|---|---|---|---|
+| Answerable from the documents | 17 | 16 | The right fact, with the right document cited |
+| Not in the documents | 5 | 5 | Replies "I couldn't find this information in your documents." and invents nothing |
+| Near misses (topic is nearby, fact is not there) | 3 | 3 | Same as above |
+| **Total** | **25** | **24** | |
+
+- The one miss was not a wrong answer: the Gemini call failed once and the API returned its degraded reply (`is_degraded: true`) instead of answering. The run is reported as it happened, without a retry.
+- For all 16 answered questions, the top-ranked retrieved chunk contained the answer and came from the correct document. Lower-ranked chunks sometimes came from unrelated sections; they did not change any answer.
+- All 8 questions the documents cannot answer were declined, with no sources and no invented figures.
+
+**Limits:** one run, one model, two short clean documents, 25 questions written by the author. This shows the pipeline behaves as intended on clean text; it is not a measure of accuracy on large or messy real-world document sets.
+
+**To repeat it:**
+1. Start the API and register a tenant (`POST /auth/register`).
+2. Upload both files from `eval/` as raw text (`POST /documents`) with the titles `Employee Handbook` and `IT Security Policy` exactly (the script checks cited titles).
+3. Run:
+```bash
+export RAG_TOKEN="<access_token from /auth/register>"
+python3 eval/run_eval.py
+```
+Optional settings: `RAG_URL` (default `http://127.0.0.1:8001`) and `RAG_DELAY` (seconds between questions, default `6`, to stay inside free-tier LLM rate limits).
+
+---
+
 ## ⚠️ Tested vs. Unverified Status
 
 - **Ingestion, Chunking, Retrieval & Isolation**: Fully tested and verified through automated test suites (parsing, BGE-M3 local vector generation, Qdrant multi-tenant filtering, parent document validation, source mapping, and RBAC).
-- **Live Gemini Answer Generation**: Checked in a small local smoke test on 16 November 2026 with `gemini-3.5-flash-lite`: one short raw-text document, one answerable question (correct answer returned with its source) and three unanswerable questions (each returned "I couldn't find this information in your documents." with empty sources). This is a smoke test, not an accuracy evaluation; other Gemini models and larger document sets are untested. In test suites, Gemini interactions are hermetically mocked.
+- **Live Gemini Answer Generation**: Evaluated locally on 28 November 2026 with `gemini-3.5-flash-lite` on a 25-question set over two short documents: 24 of 25 correct, including all 8 out-of-scope questions declined (see [Evaluation](#-evaluation)). An earlier smoke test on 16 November 2026 (one document, four questions) gave the same behaviour. Other Gemini models and larger or messier document sets are untested. In the automated test suites, Gemini interactions are hermetically mocked.
 - **No Grounding Guarantees**: This software does not guarantee factual correctness or hallucination-free generation from external LLM providers. Do not deploy to production without external quota provisioning and application-level evaluation.
 
 ---

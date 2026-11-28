@@ -1,0 +1,26 @@
+Harbor & Pine Supplies Ltd - IT Security Policy (fictional sample document for testing)
+
+1. Accounts and passwords
+Every account must use a password of at least 14 characters. Multi-factor authentication (MFA) is mandatory for email, the HR portal and all customer systems.
+Passwords must never be shared, including with IT staff. Employees should use the company password manager to store work passwords.
+
+2. Devices
+Employees receive a company laptop, which is replaced every 3 years. Personal devices may be used for work email only if they are enrolled in the company's device management system.
+Laptops must lock automatically after 5 minutes of inactivity. Full-disk encryption must remain switched on at all times.
+
+3. Remote access
+When working outside the office, employees must connect to internal systems through the company VPN. Public Wi-Fi may be used only while the VPN is connected.
+
+4. Software
+Only software from the approved software catalogue may be installed. Requests for new software are reviewed by IT within 5 working days.
+
+5. Data handling
+Customer data must not be stored on USB drives or personal cloud storage. Files containing customer data must be shared only through the company file-sharing system.
+Printed documents containing customer data must be shredded when no longer needed.
+
+6. Reporting incidents
+Suspected security incidents, including phishing emails, lost devices and accidental data sharing, must be reported to the IT Service Desk within 1 hour of being noticed.
+Lost or stolen laptops must also be reported to the employee's manager on the same day.
+
+7. Backups
+Files saved in the company file-sharing system are backed up every night and kept for 90 days. Files saved only on a laptop are not backed up.
